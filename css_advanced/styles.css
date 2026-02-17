@@ -1,0 +1,328 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+body{
+    color:white;
+}
+
+/* ========== HEADER ========== */
+header{
+    position:absolute;
+    top:0;
+    width:100%;
+    padding:30px 60px;
+    z-index:10;
+}
+
+header nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header nav img{
+    height:40px;
+}
+
+header nav ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+header nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+header nav ul li a:hover{
+    opacity:0.8;
+}
+
+
+/* ========== HERO SECTION (First big section) ========== */
+main > section:first-of-type{
+    height:100vh;
+    width:100%;
+    background:
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.8)),
+        url("./images/background.png") center/cover no-repeat; /* Replace with your actual bg image */
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* H1 TITLE */
+main > section:first-of-type h1{
+    font-size:70px;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+/* SMILES - GRIN - LAUGH */
+main > section:first-of-type span{
+    margin:0 15px;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+main > section:first-of-type span:nth-child(2){
+    margin-left:0;
+}
+
+main > section:first-of-type span{
+    color:#fff;
+    opacity:.9;
+}
+
+/* REGISTER BUTTON */
+main > section:first-of-type button{
+    margin-top:30px;
+    padding:15px 40px;
+    background:#C271FF;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+main > section:first-of-type button:hover{
+    opacity:.85;
+}
+
+
+/* ========== "Learn From the Pros" AREA INSIDE HERO ========== */
+main > section:first-of-type > div:nth-of-type(2){
+    margin-top:110px;
+}
+
+main > section:first-of-type > div:nth-of-type(2) h2{
+    font-size:32px;
+    font-weight:600;
+}
+
+main > section:first-of-type > div:nth-of-type(2) h2::first-letter{
+    color:#C271FF;
+}
+
+/* 4 profile cards */
+main > section:first-of-type > div:nth-of-type(2) > div{
+    margin-top:40px;
+    display:flex;
+    gap:60px;
+    justify-content:center;
+}
+
+main > section:first-of-type img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+main > section:first-of-type h3{
+    margin-top:10px;
+    font-size:18px;
+    font-weight:700;
+}
+
+main > section:first-of-type p{
+    font-size:13px;
+    opacity:.8;
+}
+main section:nth-of-type(2) {
+    background-color: #c36dee;            /* purple background like figma */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 60px;
+    color: #fff;
+}
+
+/* Image styling (round picture) */
+main section:nth-of-type(2) img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #fff;
+}
+
+/* Text block beside the image */
+main section:nth-of-type(2) div:nth-child(2) {
+    max-width: 600px;
+}
+
+main section:nth-of-type(2) blockquote {
+    font-size: 18px;
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Person Name */
+main section:nth-of-type(2) h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Role/position text */
+main section:nth-of-type(2) p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+section {
+    padding: 100px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+section > h2 {
+    font-size: 36px;
+    font-weight: 300;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+section > div {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+/* Each tutorial card (your <div> that contains img, h3, p, etc.) */
+section > div > div {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+section > div > div:hover {
+    transform: translateY(-12px);
+}
+
+/* Thumbnail + Play button */
+section > div > div > img:first-child {
+    width: 100%;
+    display: block;
+}
+
+section > div > div::before {
+    content: "\f04b";                         /* FontAwesome play icon */
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 68px;
+    height: 68px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #c271ff;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Title */
+section > div > div > h3 {
+    color: #c271ff !important;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 24px 20px 8px;
+}
+
+/* Description */
+section > div > div > p {
+    color: #777;
+    font-size: 14px;
+    margin: 0 20px 20px;
+    line-height: 1.5;
+}
+
+/* Author row */
+section > div > div > div:nth-child(4) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px;
+    margin-bottom: 16px;
+}
+
+section > div > div > div:nth-child(4) img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+section > div > div > div:nth-child(4) h4 {
+    color: #c271ff;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Rating + Duration row */
+section > div > div > div:nth-child(5) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px 24px;
+    font-size: 14px;
+}
+
+section > div > div > div:nth-child(5) > div i {
+    color: #c271ff;
+    margin-right: 3px;
+}
+
+/* Last star = empty */
+section > div > div > div:nth-child(5) > div i:nth-child(5) {
+    color: #e0e0e0;
+}
+
+section > div > div > p:last-child {
+    color: #c27199;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    section > div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    section > div {
+        grid-template-columns: 1fr;
+    }
+    section > h2 {
+        font-size: 28px;
+    }
+}
